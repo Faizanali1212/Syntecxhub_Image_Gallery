@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery App</title>
+    <script defer src="./app.js"></script>
+    <link rel="icon" type="image/png" href="logo.png"> <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery-wrapper">
+        <h1 class="title">Visual Experience Gallery</h1>
+        
+        <div class="filter-buttons">
+            <button class="btn active" data-name="all">All</button>
+            <button class="btn" data-name="nature">Nature</button>
+            <button class="btn" data-name="city">City</button>
+            <button class="btn" data-name="tech">Technology</button>
+        </div>
+        <div class="filterable_cards">
+    <div class="card" data-name="nature">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=500" alt="nature">
+        <div class="card_body"><h6 class="card_title">Nature 1</h6><p class="card_text">Misty Mountains</p></div>
+    </div>
+    <div class="card" data-name="nature">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500" alt="nature">
+        <div class="card_body"><h6 class="card_title">Nature 2</h6><p class="card_text">Deep Forest</p></div>
+    </div>
+    <div class="card" data-name="nature">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=500" alt="nature">
+        <div class="card_body"><h6 class="card_title">Nature 3</h6><p class="card_text">Green Hills</p></div>
+    </div>
+    <div class="card" data-name="nature">
+        <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=500" alt="nature">
+        <div class="card_body"><h6 class="card_title">Nature 4</h6><p class="card_text">Sunset Valley</p></div>
+    </div>
+    <div class="card" data-name="nature">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500" alt="nature">
+        <div class="card_body"><h6 class="card_title">Nature 5</h6><p class="card_text">Rocky Peaks</p></div>
+    </div>
+
+    <div class="card" data-name="city">
+        <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?w=500" alt="city">
+        <div class="card_body"><h6 class="card_title">City 1</h6><p class="card_text">Golden Bridge</p></div>
+    </div>
+    <div class="card" data-name="city">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=500" alt="city">
+        <div class="card_body"><h6 class="card_title">City 2</h6><p class="card_text">Downtown Lights</p></div>
+    </div>
+    <div class="card" data-name="city">
+        <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=500" alt="city">
+        <div class="card_body"><h6 class="card_title">City 3</h6><p class="card_text">Skyscrapers</p></div>
+    </div>
+    <div class="card" data-name="city">
+        <img src="https://img.freepik.com/free-photo/los-angeles-downtown-buildings-night_649448-298.jpg?semt=ais_hybrid&w=740&q=80" alt="city">
+        <div class="card_body"><h6 class="card_title">City 4</h6><p class="card_text">Night Streets</p></div>
+    </div>
+    <div class="card" data-name="city">
+        <img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?w=500" alt="city">
+        <div class="card_body"><h6 class="card_title">City 5</h6><p class="card_text">Urban Sunset</p></div>
+    </div>
+
+    <div class="card" data-name="tech">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500" alt="tech">
+        <div class="card_body"><h6 class="card_title">Tech 1</h6><p class="card_text">Circuit Board</p></div>
+    </div>
+    <div class="card" data-name="tech">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500" alt="tech">
+        <div class="card_body"><h6 class="card_title">Tech 2</h6><p class="card_text">Cyber Security</p></div>
+    </div>
+    <div class="card" data-name="tech">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLFdGY5PCJC67iscWxRbIxDILFgWtHZTkprQ&s" alt="tech">
+        <div class="card_body"><h6 class="card_title">Tech 3</h6><p class="card_text">Coding Setup</p></div>
+    </div>
+    <div class="card" data-name="tech">
+        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=500" alt="tech">
+        <div class="card_body"><h6 class="card_title">Tech 4</h6><p class="card_text">Robotics</p></div>
+    </div>
+    <div class="card" data-name="tech">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500" alt="tech">
+        <div class="card_body"><h6 class="card_title">Tech 5</h6><p class="card_text">Artificial Intelligence</p></div>
+    </div>
+</div>
+    </div>
+
+    <div class="lightbox">
+        <div class="wrapper">
+            <header>
+                <div class="buttons"><span class="close-icon">X</span></div>
+            </header>
+            <div class="preview-img">
+                <img src="" alt="preview-img">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
